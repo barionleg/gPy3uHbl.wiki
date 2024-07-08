@@ -8,4 +8,4 @@ https://barionleg.github.io/ID_Recognition/
 
 https://barionleg.github.io/ID_Recognition/public/index.html
 
-![image](https://github.com/barionleg/ID_Recognition/assets/102619282/edc95b7c-0124-4870-a71f-5a9d0d82d601)
+![image](https://github.com/barionleg/gPy3uHbl/assets/102619282/d305b7b8-3b34-478a-bf90-7a6683020e31)
