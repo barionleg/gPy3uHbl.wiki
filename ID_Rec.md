@@ -19,3 +19,4 @@ Pdf on the way:
 
 https://barionleg.github.io/gPy3uHbl/heiracliglyph/(7)%20Как%20создать%20считыватель%20удостоверений%20личности%20и%20паспортов%20менее%20чем%20за%20час%20с%20помощью%20Azure%20AI%20_%20LinkedIn.pdf
 
+![image](https://github.com/barionleg/gPy3uHbl/assets/102619282/f3955100-735d-4790-9128-ca39adbaca82)
