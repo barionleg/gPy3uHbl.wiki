@@ -20,3 +20,10 @@ Pdf on the way:
 https://barionleg.github.io/gPy3uHbl/heiracliglyph/(7)%20Как%20создать%20считыватель%20удостоверений%20личности%20и%20паспортов%20менее%20чем%20за%20час%20с%20помощью%20Azure%20AI%20_%20LinkedIn.pdf
 
 ![image](https://github.com/barionleg/gPy3uHbl/assets/102619282/f3955100-735d-4790-9128-ca39adbaca82)
+
+project guide Microsoft Azure
+
+https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/quickstarts/try-sample-label-tool?view=doc-intel-2.1.0&tabs=v2-0#create-a-new-project
+
+![image](https://github.com/barionleg/gPy3uHbl/assets/102619282/ee5bc58e-8d87-4e9e-ba50-5a9787ee49e9)
+
