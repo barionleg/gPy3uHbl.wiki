@@ -1,6 +1,9 @@
 [Welcome to the gPy3uHbl wiki!](https://github.com/barionleg/gPy3uHbl/wiki/)
 
-<img width="321" height="435" alt="image" src="https://github.com/user-attachments/assets/28a439c6-eca4-41b0-9059-43ca47450b70" />
+lokalt: G:\Clones_github\A.g.₽y3uHbI
+
+medical_demografic_rituals_untill_reproductive_genmergning
+
 
 
 
