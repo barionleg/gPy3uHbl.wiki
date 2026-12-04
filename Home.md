@@ -2,6 +2,9 @@
 
 lokalt: G:\Clones_github\A.g.₽y3uHbI
 
+<img width="211" height="320" alt="medical_demografic_rituals_untill_reproductive_genmergning_DAP_in_Neo_Gogh_style_459886_reduced_size_211x320" src="https://github.com/user-attachments/assets/2e964a68-17bd-4ead-98a7-487b4c9af2d2" />
+
+
 medical_demografic_rituals_untill_reproductive_genmergning
 
 
